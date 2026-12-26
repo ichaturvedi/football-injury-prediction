@@ -106,7 +106,7 @@ The incident-associated player is manually identified in the tracked football fo
 The proposed repository organisation is:
 
 ```text
-Football-TAC-GitHub/
+football-injury-prediction/
 |
 |-- README.md
 |-- requirements.txt
@@ -121,7 +121,7 @@ Football-TAC-GitHub/
 |
 |-- football_bytetrack_gpu.py
 |-- train_social_lstm_gpu.py
-|-- football_pipeline_injury_id_evaluation_track_metrics_with_videos_ade_fde_only.py
+|-- football_pipeline_injury.py
 |
 |-- football_social_lstm_torchscript.pt
 |-- sensor.csv
