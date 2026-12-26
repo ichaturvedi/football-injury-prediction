@@ -1,0 +1,12 @@
+# TAC football pipeline dependencies
+# Install a PyTorch build compatible with your CPU/CUDA environment.
+# Versions are intentionally unpinned until the full workflow is tested.
+torch
+ultralytics
+opencv-python
+numpy
+pandas
+openpyxl
+scikit-learn
+# Optional for ONNX export from the Social-LSTM training script:
+onnx
