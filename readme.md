@@ -3,8 +3,7 @@
 Video-based multi-agent trajectory forecasting, control-inspired trajectory correction, and player-level risk analysis.
 
 ## Demonstration
-
-![Football video demonstration](football_demo.gif)
+<img width="320" height="180" alt="football_demo" src="https://github.com/user-attachments/assets/8c504942-36fb-4d3d-a84f-d5b823b3cd6c" />
 
 *Example football footage illustrating a player and ball during a match. This is a video illustration, not an overlay of ByteTrack identities, Social-LSTM predictions, or TAC risk scores.*
 
