@@ -27,7 +27,7 @@ football-injury-prediction/
 ├── requirements.txt
 ├── football_bytetrack_gpu.py
 ├── train_social_lstm_gpu.py
-├── football_pipeline_injury_id_evaluation_track_metrics_with_videos_ade_fde_only.py
+├── football_pipeline_injury.py
 ├── football_best_bytetrack.yaml
 ├── assets/
 │   └── football_demo.gif
@@ -47,7 +47,7 @@ The directories above are the recommended layout. Keep actual file names, and on
 - `sensor.csv`: injury-related reference features for KNN-based risk fusion.
 - `injury_labels.xlsx`: manually identified player IDs for evaluating incident-associated risk rankings.
 
-The structured injury dataset is not paired with the individuals in the football videos. See the [University Football Injury Prediction Dataset](https://www.kaggle.com/datasets/yuanchunhong/university-football-injury-prediction).
+The structured injury dataset is not paired with the individuals in the football videos. See the [University Football Injury Prediction Dataset](https://www.kaggle.com/datasets/yuanchunhong/university-football-injury-prediction-dataset/data).
 
 ## Installation
 
@@ -90,7 +90,7 @@ The training script builds observation/prediction windows and saves checkpoints 
 ### 3. Apply TAC and evaluate risk
 
 ```bash
-python football_pipeline_injury_id_evaluation_track_metrics_with_videos_ade_fde_only.py \
+python football_pipeline_injury.py \
   CardClipsOut models/football_social_lstm_torchscript.pt results \
   --sensor sensor.csv \
   --injury-labels injury_labels.xlsx \
